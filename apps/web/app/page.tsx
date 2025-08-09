@@ -16,7 +16,7 @@ export default function Home() {
 
     }}>
       <TextInput onChange={() => {
-        alert("hello je")
+        console.log("hi jee")
       }} size="big" placeholder="roomId"></TextInput>
 
       <button onClick={() => {
