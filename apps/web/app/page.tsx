@@ -15,7 +15,9 @@ export default function Home() {
       alignItems:"center",
 
     }}>
-      <TextInput size="big" placeholder="roomId"></TextInput>
+      <TextInput onChange={() => {
+        alert("hello je")
+      }} size="big" placeholder="roomId"></TextInput>
 
       <button onClick={() => {
         router.push(`chat/123`)

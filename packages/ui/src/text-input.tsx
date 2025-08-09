@@ -2,6 +2,7 @@
 interface inputType  {
     placeholder:string;
     size:"big"|"small";
+    onChange:() => void
     
 }
 export function TextInput ({placeholder,size}:inputType){

@@ -21,4 +21,9 @@ app.get("/chat",(req,res) => {
     })
 });
 
+app.post("/logout",(req,res)=> {
+    res.json({
+        message:"go on logout route"
+    })
+})
 app.listen(4000);
